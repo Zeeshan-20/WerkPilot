@@ -1,0 +1,16 @@
+[project]
+name = "werkpilot"
+version = "0.1.0"
+description = "Checks Werkstudent job postings against my profile"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Zeeshan Khan", email = "zeeshan002001@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.32.0",
+    "mcp[cli]<2",
+    "openai-agents>=0.26.0",
+    "python-dotenv>=1.2.4",
+]
